@@ -1,12 +1,12 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "description": "Portable LLM-driven browser-automation & web-scraping MCP server - one binary, three engines (Chrome / Lightpanda / Obscura).",
   "homepage": "https://github.com/prokopis3/webrain",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/prokopis3/webrain/releases/download/v0.19.0/webrain-windows-x86_64.exe",
-      "hash": "56B1FBD514308757271349F188772F4C739F5EB98AFED996F63B485DF98ACDBC",
+      "url": "https://github.com/prokopis3/webrain/releases/download/v0.20.0/webrain-windows-x86_64.exe",
+      "hash": "9D69ACD8BBE6B43C31D3B8F80B5BA1F32967809C82DA08089E4E5DF7D1032625",
       "bin": [
         [
           "webrain-windows-x86_64.exe",
@@ -15,8 +15,8 @@
       ]
     },
     "arm64": {
-      "url": "https://github.com/prokopis3/webrain/releases/download/v0.19.0/webrain-windows-aarch64.exe",
-      "hash": "817CEA732E98A601655CDFAE09DFAB4F032DADDDE3F8D0D97D081BF44F234A8C",
+      "url": "https://github.com/prokopis3/webrain/releases/download/v0.20.0/webrain-windows-aarch64.exe",
+      "hash": "37F4D1BEDFF4311691A38BF8DC7B80F47D5A5D23D37C63A61D0C8A3CE6E0F6E5",
       "bin": [
         [
           "webrain-windows-aarch64.exe",
